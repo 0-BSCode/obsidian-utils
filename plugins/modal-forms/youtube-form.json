@@ -1,0 +1,37 @@
+{
+  "title": "YouTube Note",
+  "name": "youtube-form",
+  "fields": [
+    {
+      "name": "title",
+      "label": "Title",
+      "description": "Title of the note",
+      "isRequired": true,
+      "input": {
+        "type": "text",
+        "hidden": false
+      }
+    },
+    {
+      "name": "channel-name",
+      "label": "Channel Name",
+      "description": "Name of channel that uploaded the video",
+      "isRequired": true,
+      "input": {
+        "type": "text",
+        "hidden": false
+      }
+    },
+    {
+      "name": "video-link",
+      "label": "Video Link",
+      "description": "Link to the video",
+      "isRequired": true,
+      "input": {
+        "type": "text",
+        "hidden": false
+      }
+    }
+  ],
+  "version": "1"
+}
