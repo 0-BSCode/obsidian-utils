@@ -6,5 +6,5 @@ tR = `- ${emoji}(pomodoro::${log.mode}): (begin:: ${log.begin.format(
                     log.duration
                 }m) / (session:: ${
                     log.session
-                }m) | 🆔(sessionId::${id}))`;
+                }m)`;
 %>
